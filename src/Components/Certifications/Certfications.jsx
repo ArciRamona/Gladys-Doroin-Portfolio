@@ -1,0 +1,80 @@
+/* eslint-disable no-unused-vars */
+import React from "react";
+import { useState, useEffect } from "react";
+import PropTypes from "prop-types";
+import { motion } from "framer-motion";
+import "./Certifications.css"; // Import the CSS file for styling
+import certificateImage from "../../assets/Certifications/UC-8aefaf7f-838a-4370-8f64-379197df8ca0.jpg";
+
+const certifications = [
+  {
+    id: 1,
+    title: "Full-Stack Web Developer ",
+    issuer: "Udemy",
+    year: 2023,
+    img: certificateImage,
+    link: "",
+  },
+];
+
+const Certifications = () => {
+  const [theme, setTheme] = useState(
+    localStorage.getItem("currentMode") ?? "dark"
+  );
+
+  useEffect(() => {
+    if (theme === "light") {
+      document.body.classList.remove("dark");
+      document.body.classList.add("light");
+    } else {
+      document.body.classList.remove("light");
+      document.body.classList.add("dark");
+    }
+  }, [theme]);
+  return (
+    <section id="certifications">
+      <div>
+        <motion.h2
+          initial={{ y: "7rem", opacity: 0 }}
+          animate={{ y: 0, opacity: 1 }}
+          transition={{
+            duration: 4,
+            type: "spring",
+          }}
+          className="title-certifications"
+        >
+          📜 Certifications
+        </motion.h2>
+      </div>
+      <motion.div
+        layout
+        initial={{ transform: "scale(0)" }}
+        animate={{ transform: "scale(1)" }}
+        transition={{
+          duration: 5,
+          type: "spring",
+        }}
+        className="certifications-container"
+      >
+        {certifications.map((cert) => (
+          <div className="cert-card" key={cert.id}>
+            <img src={cert.img} alt={cert.title} />
+            <h3>{cert.title}</h3>
+            <p>
+              Issued by {cert.issuer} - {cert.year}
+            </p>
+            <a href={cert.link} target="_blank" rel="noopener noreferrer">
+              View Credential
+            </a>
+          </div>
+        ))}
+      </motion.div>
+    </section>
+  );
+};
+// ✅ Add PropTypes validation
+Certifications.propTypes = {
+  theme: PropTypes.string.isRequired, // Ensures theme is a required string prop
+};
+
+export default Certifications;

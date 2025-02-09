@@ -6,6 +6,7 @@ import Hero from "./Components/2-Hero/Hero";
 import Contact from "./Components/4-Contact/Contact";
 import Footer from "./Components/5-Footer/Footer";
 import Main from "./Components/3-Main/Main";
+import Certifications from "./Components/Certifications/Certfications";
 
 function App() {
   useEffect(() => {
@@ -26,6 +27,8 @@ function App() {
         <Hero />
         <div className="divider" />
         <Main />
+        <div className="divider" />
+        <Certifications />
         <div className="divider" />
         <Contact />
         <div className="divider" />

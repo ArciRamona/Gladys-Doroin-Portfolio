@@ -1,0 +1,69 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+
+.certifications-container {
+  font-family: "Outfit", sans-serif;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+#certifications .title-certifications {
+  font-family: "Outfit", sans-serif;
+  font-size: 2.1rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: var(--title);
+}
+.cert-card {
+  width: 250px;
+
+  padding: 15px;
+  border-radius: 10px;
+
+  text-align: center;
+
+  box-shadow: 0 1px 5px #00000032;
+  border: 0.1px solid rgba(03, 188, 252, 0.3);
+  border-radius: 15px;
+  background-image: linear-gradient(
+    rgba(255, 255, 255, 0.176),
+    rgba(255, 255, 255, 0.05)
+  );
+}
+.light .cert-card {
+  border: none;
+}
+
+.cert-card img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.cert-card h3 {
+  margin: 10px 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+.light .cert-card {
+  color: rgba(36, 37, 46, 1);
+}
+.light .cert-card h3 {
+  color: var(--title);
+}
+
+.light .cert-card p {
+  color: var(--subtitle);
+}
+
+.cert-card a {
+  margin-top: 7px;
+  display: block;
+  padding: 8px;
+  background: rgba(03, 188, 252, 0.3);
+
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.cert-card a:hover {
+  background: var(--blue);
+}
