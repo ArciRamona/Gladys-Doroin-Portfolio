@@ -5,6 +5,7 @@ import PropTypes from "prop-types";
 import { motion } from "framer-motion";
 import "./Certifications.css"; // Import the CSS file for styling
 import certificateImage from "../../assets/Certifications/UC-8aefaf7f-838a-4370-8f64-379197df8ca0.jpg";
+import certificateDataAnalysis from "../../assets/Certifications/UC-f9841170-0c58-4fa8-8ee8-f2e171d2f2ed.jpg";
 
 const certifications = [
   {
@@ -14,6 +15,14 @@ const certifications = [
     year: 2023,
     img: certificateImage,
     link: "",
+  },
+  {
+    id: 2,
+    title: "Data Analysis | SQL, Tableau, Power BI & Excel",
+    issuer: "Udemy",
+    year: 2025,
+    img: certificateDataAnalysis,
+    link: "https://www.udemy.com/certificate/UC-f9841170-0c58-4fa8-8ee8-f2e171d2f2ed/",
   },
 ];
 
