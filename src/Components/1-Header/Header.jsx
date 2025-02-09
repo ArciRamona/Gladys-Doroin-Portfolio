@@ -40,9 +40,9 @@ function Header() {
           <li className="menu-bar">
             <a href="#Projects">Project</a>
           </li>
-          {/* <li className="menu-bar">
-            <a href="">Speaking</a>
-          </li> */}
+          <li className="menu-bar">
+            <a href="#certifications">Certifications</a>
+          </li>
           <li className="menu-bar">
             <a href="#Contact">Contact</a>
           </li>
@@ -95,6 +95,9 @@ function Header() {
               <a className="menu-nav" href="#Projects">
                 Project
               </a>
+            </li>
+            <li className="menu-bar">
+              <a href="#certifications">Certifications</a>
             </li>
             <li>
               <a className="menu-nav" href="#Contact">
