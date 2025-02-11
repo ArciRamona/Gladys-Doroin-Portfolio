@@ -9,7 +9,7 @@ import { motion } from "framer-motion";
 const hero = () => {
   const lottieRef = useRef();
   return (
-    <section className="hero-wrapper flex">
+    <section id="About" className="hero-wrapper flex">
       <div className="left-section">
         <div className="heroBox">
           <motion.div

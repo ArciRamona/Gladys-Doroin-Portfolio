@@ -7,7 +7,7 @@ const Footer = () => {
     <footer className="flex">
       <ul>
         <li>
-          <a href="../../../NavPages/AboutMe/AboutMe.html">About</a>
+          <a href="#About">About</a>
         </li>
         <li>
           <a href="#Projects">Project</a>

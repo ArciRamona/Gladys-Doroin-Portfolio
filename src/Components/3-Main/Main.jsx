@@ -69,6 +69,14 @@ function Main() {
         >
           MERN
         </button>
+        <button
+          onClick={() => {
+            handleClick("redux");
+          }}
+          className={currentActive === "node" ? "active" : null}
+        >
+          Redux Toolkit
+        </button>
 
         <button
           onClick={() => {

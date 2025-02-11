@@ -1,7 +1,7 @@
 export const myProjects = [
   {
     projectTitle: "E-commerce Project",
-    category: ["mern", "js", "react", "css"],
+    category: ["mern", "js", "react", "css", "redux"],
     imgPath: "",
     gitHubUrl: "",
     subTitle: [
