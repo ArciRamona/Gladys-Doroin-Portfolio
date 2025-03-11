@@ -2,7 +2,7 @@
 import React from "react";
 import { useState, useEffect } from "react";
 import "./Header.css";
-import CV from "../../assets/CV/Gladys Doroin Resume F.pdf";
+import CV from "../../assets/CV/Gladys Doroin Resume F31.pdf";
 
 function Header() {
   const [showModel, setshowModel] = useState(false);
