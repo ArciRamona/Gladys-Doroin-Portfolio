@@ -38,9 +38,9 @@ const hero = () => {
             >
               Aspiring Software Engineer. MERN Stack Developer. Data Science{" "}
               <br />
-              <span className="subTitle">
+              {/* <span className="subTitle">
                 Enthusiast with a Passion for E-Commerce and Creative Design{" "}
-              </span>
+              </span> */}
             </motion.h1>
             <motion.p
               id="About"
@@ -52,9 +52,30 @@ const hero = () => {
               }}
               className="about"
             >
-              Hello! I’m a passionate Computer Science student with a knack for
-              problem-solving and a love for creating impactful digital
-              solutions. My expertise spans{" "}
+              Hi! I’m a Computer Science student passionate about building
+              smart, scalable E-Commerce solutions. I specialize in the{" "}
+              <span className="AboutHighlights"> MERN stack</span>,{" "}
+              <span className="AboutHighlights">JavaScript</span>, and{" "}
+              <span className="AboutHighlights">Data Science</span>, with a
+              growing focus on
+              <span className="AboutHighlights">AI-powered features</span> for
+              web apps. <br /> <br />
+              With a creative edge in{" "}
+              <span className="AboutHighlights">brand design</span>, I blend
+              functionality with aesthetics to deliver seamless digital
+              experiences. Whether it’s crafting responsive interfaces,
+              analyzing data, or shaping brand identities - I aim to create with
+              purpose and precision. Currently honing my skills in{" "}
+              <span className="AboutHighlights">Web development</span> and{" "}
+              <span className="AboutHighlights">Machine Learning</span>,
+              focusing on integrating{" "}
+              <span className="AboutHighlights">AI-driven Features</span> into
+              e-commerce solutions. Whether it’s designing a responsive website,
+              analyzing data for actionable insights, or crafting a compelling
+              brand identity, I’m committed to excellence and continuous growth.
+              {/* Hello! I’m a passionate Computer Science
+              student with a knack for problem-solving and a love for creating
+              impactful digital solutions. My expertise spans{" "}
               <span className="AboutHighlights">JavaScript</span> ,{" "}
               <span className="AboutHighlights">MERN stack development</span>,
               and <span className="AboutHighlights">Data Science</span>, with a
@@ -77,7 +98,7 @@ const hero = () => {
               <span className="AboutHighlights">AI-driven Features</span> into
               e-commerce solutions. Whether it’s designing a responsive website,
               analyzing data for actionable insights, or crafting a compelling
-              brand identity, I’m committed to excellence and continuous growth.
+              brand identity, I’m committed to excellence and continuous growth. */}
             </motion.p>
           </div>
           <motion.div

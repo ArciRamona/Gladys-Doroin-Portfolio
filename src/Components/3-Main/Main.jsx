@@ -98,6 +98,15 @@ function Main() {
 
         <button
           onClick={() => {
+            handleClick("");
+          }}
+          className={currentActive === "" ? "active" : null}
+        >
+          SQL
+        </button>
+
+        <button
+          onClick={() => {
             handleClick("ps");
           }}
           className={currentActive === "ps" ? "active" : null}
