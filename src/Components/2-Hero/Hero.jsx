@@ -54,7 +54,7 @@ const hero = () => {
             >
               Hi! I’m a Computer Science student passionate about building
               smart, scalable E-Commerce solutions. I specialize in the{" "}
-              <span className="AboutHighlights"> MERN stack</span>,{" "}
+              <span className="AboutHighlights">MERN stack</span>,{" "}
               <span className="AboutHighlights">JavaScript</span>, and{" "}
               <span className="AboutHighlights">Data Science</span>, with a
               growing focus on

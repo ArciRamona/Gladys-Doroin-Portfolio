@@ -2,10 +2,10 @@ export const myProjects = [
   {
     projectTitle: "E-commerce Project",
     category: ["mern", "js", "react", "css", "redux"],
-    imgPath: "",
+    imgPath: "/EcommerceProjectImage1.png",
     gitHubUrl: "",
     subTitle: [
-      "(This is a ongoing project). A Powerful E-commerce Project using React, Redux Toolkit, Node.js, Express, MongoDB, Stripe from DEV to DEPLOYMENT",
+      "This Powerful E-commerce Full-Stack Project is built using React.js, Redux Toolkit, Node.js, Express, MongoDB, and Stripe API, covering the entire process from development to full production deployment.",
     ],
   },
 
@@ -38,7 +38,7 @@ export const myProjects = [
     imgPath: "/Eco-mmerceMDS.jpg",
     gitHubUrl: "https://github.com/ArciRamona/Eco-mmerce-store.git",
     subTitle: [
-      "Medical Supplier Website Project using React, Redux Toolkit, Node.js, Express, MongoDB.(Ongoing Backend Development)",
+      "This Medical Supplier E-commerce Website is being developed using React.js, Redux Toolkit, and MongoDB. The backend with Node.js and Express is planned for development, focusing on future API and database integration.",
     ],
     vercelLink: "https://eco-mmerce-store.vercel.app/",
   },
