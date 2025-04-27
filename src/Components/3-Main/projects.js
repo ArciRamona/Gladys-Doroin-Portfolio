@@ -35,10 +35,10 @@ export const myProjects = [
   {
     projectTitle: "Ecommerce Website Project",
     category: ["mern", "js", "react", "sql", "css"],
-    imgPath: "/Eco-mmerceMDS.jpg",
+    imgPath: "/public/Eco-mmerceMDS1.png",
     gitHubUrl: "https://github.com/ArciRamona/Eco-mmerce-store.git",
     subTitle: [
-      "This Medical Supplier E-commerce Website is being developed using React.js, Redux Toolkit, and MongoDB. The backend with Node.js and Express is planned for development, focusing on future API and database integration.",
+      "This Medical Supplier E-commerce Website is being developed using React.js, Redux Toolkit, and MongoDB. The backend with Node.js and Express is planned for development.",
     ],
     vercelLink: "https://eco-mmerce-store.vercel.app/",
   },
@@ -46,7 +46,7 @@ export const myProjects = [
   {
     projectTitle: "My React Porfolio Project Resource Code",
     category: ["js", "react", "css"],
-    imgPath: "/MyReactPortfolioResourceCode.jpg", // TODO
+    imgPath: "/MyReactPortfolioResourceCode1.png", // TODO
     gitHubUrl: "https://github.com/ArciRamona/Gladys-Doroin-Portfolio.git",
     subTitle: [
       "Crafting Modern Web Experiences with React, JavaScript, HTML, and CSS through this portfolio project",
@@ -57,7 +57,7 @@ export const myProjects = [
   {
     projectTitle: "Adobe Photoshop Design Project",
     category: ["ps"],
-    imgPath: "/PhotoManipulationOrange&Fish-3.png",
+    imgPath: "/public/PhotoManipulationOrange&Fish-31.png",
     subTitle:
       "Unleashing Visual Fantasies: A Photoshop Photo Manipulation Journey",
     vercelLink:
