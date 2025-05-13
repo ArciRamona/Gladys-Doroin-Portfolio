@@ -35,7 +35,7 @@ export const myProjects = [
   {
     projectTitle: "Ecommerce Website Project",
     category: ["mern", "js", "react", "sql", "css"],
-    imgPath: "/public/Eco-mmerceMDS1.png",
+    imgPath: "/Eco-mmerceMDS1.png",
     gitHubUrl: "https://github.com/ArciRamona/Eco-mmerce-store.git",
     subTitle: [
       "This Medical Supplier E-commerce Website is being developed using React.js, Redux Toolkit, and MongoDB. The backend with Node.js and Express is planned for development.",
