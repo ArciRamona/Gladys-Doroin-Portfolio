@@ -57,7 +57,7 @@ export const myProjects = [
   {
     projectTitle: "Adobe Photoshop Design Project",
     category: ["ps"],
-    imgPath: "/public/PhotoManipulationOrange&Fish-31.png",
+    imgPath: "/PhotoManipulationOrange&Fish-31.png",
     subTitle:
       "Unleashing Visual Fantasies: A Photoshop Photo Manipulation Journey",
     vercelLink:
