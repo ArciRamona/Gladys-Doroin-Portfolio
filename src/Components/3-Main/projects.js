@@ -3,7 +3,9 @@ export const myProjects = [
     projectTitle: "E-commerce Project",
     category: ["mern", "js", "react", "css", "redux"],
     imgPath: "/EcommerceProjectImage1.png",
-    gitHubUrl: "",
+    vercelLink: "https://souq-box-to9j.vercel.app/",
+    gitHubUrl: "https://github.com/ArciRamona/Souq-Box.git",
+
     subTitle: [
       "This Powerful E-commerce Full-Stack Project is built using React.js, Redux Toolkit, Node.js, Express, MongoDB, and Stripe API, covering the entire process from development to full production deployment.",
     ],
