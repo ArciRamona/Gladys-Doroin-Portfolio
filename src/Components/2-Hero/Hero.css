@@ -14,7 +14,7 @@ section.hero-wrapper .parent-avatar.flex {
 }
 section.hero-wrapper .avatar {
   width: 150px;
-  border: 2px solid var(--peach);
+  /* border: 2px solid var(--peach); */
   border-radius: 50%;
 
   /* box-shadow: 2px 2px 40px var(--peach) inset; */
@@ -25,17 +25,17 @@ section.hero-wrapper .icon-verified {
   font-size: 1.1rem;
   margin-bottom: 1.3rem;
 }
-section.hero-wrapper {
+/* section.hero-wrapper {
   padding: 2rem;
   width: 90rem;
   border: 1px solid var(--border);
 
-  box-shadow: 2px 2px 20px var(--border);
+  box-shadow: 1px 1px 20px var(--border);
 
   margin-left: calc(
     var(--container-padding) * -1 + var(--container-padding) * 1
   );
-}
+} */
 
 section.hero-wrapper h1.title {
   font-size: 3.2rem;
@@ -63,7 +63,7 @@ section.hero-wrapper p.about {
 
 .light section.hero-wrapper p.about span {
   font-weight: 600;
-  color: var(--peach);
+  /* color: var(--peach); */
 }
 
 section.hero-wrapper .all-icons {
