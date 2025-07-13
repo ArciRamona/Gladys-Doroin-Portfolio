@@ -6,6 +6,7 @@ import { motion } from "framer-motion";
 import "./Certifications.css"; // Import the CSS file for styling
 import certificateImage from "../../assets/Certifications/UC-8aefaf7f-838a-4370-8f64-379197df8ca0.jpg";
 import certificateDataAnalysis from "../../assets/Certifications/UC-f9841170-0c58-4fa8-8ee8-f2e171d2f2ed.jpg";
+import certificationEcommerce from "../../assets/Certifications/UC-9c10d564-2f73-46a7-8755-ba9843b2e6d8.jpg";
 
 const certifications = [
   {
@@ -23,6 +24,14 @@ const certifications = [
     year: 2025,
     img: certificateDataAnalysis,
     link: "https://www.udemy.com/certificate/UC-f9841170-0c58-4fa8-8ee8-f2e171d2f2ed/",
+  },
+  {
+    id: 3,
+    title: "MERN Stack Full Ecommerce Site - Using React, Redux, Node.js",
+    issuer: "Udemy",
+    year: 2025,
+    img: certificationEcommerce,
+    link: "https://www.udemy.com/certificate/UC-9c10d564-2f73-46a7-8755-ba9843b2e6d8/",
   },
 ];
 
