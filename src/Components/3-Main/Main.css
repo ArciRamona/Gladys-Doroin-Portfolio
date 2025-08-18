@@ -94,10 +94,16 @@ main section.right-section.flex {
   text-transform: capitalize;
 }
 
-.card .box .sub-title {
+.card .box .text {
   color: var(--subtitle);
   font-size: 0.8rem;
   margin-top: 0.7rem;
+}
+
+.card .box .sub-title {
+  color: var(--subtitle);
+  font-size: 0.8rem;
+  /* margin-top: 0.7rem; */
   margin-bottom: 1.1rem;
 }
 

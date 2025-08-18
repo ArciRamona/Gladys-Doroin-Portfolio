@@ -36,8 +36,7 @@ const hero = () => {
               transition={{ duration: 3, type: "spring" }}
               className="title"
             >
-              Aspiring Software Engineer. MERN Stack Developer. Data Science{" "}
-              <br />
+              Aspiring Cloud Security & AI-Powered Software Engineer <br />
               {/* <span className="subTitle">
                 Enthusiast with a Passion for E-Commerce and Creative Design{" "}
               </span> */}
@@ -52,7 +51,28 @@ const hero = () => {
               }}
               className="about"
             >
-              Hi! I’m a Computer Science student passionate about building
+              I’m a Computer Science student and MERN Stack Developer with
+              expertise in Data Science, Cloud Deployment, and Web Application
+              Security. My work blends modern web technologies with AI-driven
+              features — and now integrates advanced security practices to
+              protect and scale applications in the cloud. <br /> <br />
+              From building secure, scalable e-commerce platforms to deploying
+              AI-powered analytics dashboards, I aim to deliver solutions that
+              are{" "}
+              <span className="AboutHighlights">
+                functional, intelligent, and cyber-resilient
+              </span>
+              . Whether it’s securing web applications, analyzing data for
+              threat detection, or designing seamless user experiences, my focus
+              is on creating with purpose and precision. <br /> <br />
+              Currently advancing in{" "}
+              <span className="AboutHighlights">
+                {" "}
+                AWS Cloud Security, Ethical Hacking, and AI Security{" "}
+              </span>{" "}
+              to bridge the gap between software development and cybersecurity
+              engineering.
+              {/* Hi! I’m a Computer Science student passionate about building
               smart, scalable E-Commerce solutions. I specialize in the{" "}
               <span className="AboutHighlights">MERN stack</span>,{" "}
               <span className="AboutHighlights">JavaScript</span>, and{" "}
@@ -72,7 +92,7 @@ const hero = () => {
               <span className="AboutHighlights">AI-driven Features</span> into
               e-commerce solutions. Whether it’s designing a responsive website,
               analyzing data for actionable insights, or crafting a compelling
-              brand identity, I’m committed to excellence and continuous growth.
+              brand identity, I’m committed to excellence and continuous growth. */}
               {/* Hello! I’m a passionate Computer Science
               student with a knack for problem-solving and a love for creating
               impactful digital solutions. My expertise spans{" "}
@@ -109,6 +129,7 @@ const hero = () => {
               type: "spring",
             }}
             className="all-icons flex"
+            a
           >
             <div>
               <a

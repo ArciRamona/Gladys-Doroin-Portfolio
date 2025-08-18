@@ -46,6 +46,51 @@ function Main() {
 
         <button
           onClick={() => {
+            handleClick("python");
+          }}
+          className={currentActive === "python" ? "active" : null}
+        >
+          Python
+        </button>
+
+        <button
+          onClick={() => {
+            handleClick("scikit-learn");
+          }}
+          className={currentActive === "scikit-learn" ? "active" : null}
+        >
+          Scikit-learn
+        </button>
+
+        <button
+          onClick={() => {
+            handleClick("aws-cloudWatch");
+          }}
+          className={currentActive === "aws-cloudWatch" ? "active" : null}
+        >
+          AWS CloudWatch
+        </button>
+
+        <button
+          onClick={() => {
+            handleClick("aws-SageMaker");
+          }}
+          className={currentActive === "aws-SageMaker" ? "active" : null}
+        >
+          AWS SageMaker
+        </button>
+
+        <button
+          onClick={() => {
+            handleClick("plotly/Dash");
+          }}
+          className={currentActive === "plotly/Dash" ? "active" : null}
+        >
+          Plotly/Dash
+        </button>
+
+        <button
+          onClick={() => {
             handleClick("js");
           }}
           className={currentActive === "js" ? "active" : null}
@@ -141,6 +186,7 @@ function Main() {
               <img src={item.imgPath} alt="" width={269} />
               <div style={{ width: "256px" }} className="box">
                 <h1 className="title">{item.projectTitle}</h1>
+                <h3 className="text">{item.text}</h3>
                 <p className="sub-title">{item.subTitle}</p>
                 <div className="flex icons">
                   <div style={{ gap: "11px" }} className="flex">

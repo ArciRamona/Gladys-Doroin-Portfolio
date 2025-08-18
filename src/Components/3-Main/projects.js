@@ -1,59 +1,78 @@
 export const myProjects = [
   {
-    projectTitle: "E-commerce Project",
+    projectTitle: "E-Commerce Security Platform",
     category: ["mern", "js", "react", "css", "redux"],
     imgPath: "/EcommerceProjectImage1.png",
     vercelLink: "https://souq-box-to9j.vercel.app/",
     gitHubUrl: "https://github.com/ArciRamona/Souq-Box.git",
-
+    text: "Stack: React.js, Redux Toolkit, Node.js, Express, MongoDB, Stripe API",
     subTitle: [
-      "This Powerful E-commerce Full-Stack Project is built using React.js, Redux Toolkit, Node.js, Express, MongoDB, and Stripe API, covering the entire process from development to full production deployment.",
+      `Developed a full-stack e-commerce solution with secure authentication (JWT + refresh tokens) and password hashing (bcrypt).
+    Implemented input validation to prevent SQL injection and XSS attacks.
+    Configured HTTPS and secure payment handling via Stripe API.
+    Deployed with AWS S3 encryption and security group restrictions.`,
     ],
   },
 
   {
-    projectTitle: "Gemini Clone Project",
+    projectTitle: "Gemini Clone 2.0",
     category: ["mern", "js", "react", "css", "node"],
     imgPath: "/gemini.png",
     gitHubUrl: "https://github.com/ArciRamona/Gemini-Clone.git",
+    text: "Stack: React.js, Gemini API",
     subTitle: [
-      "This Google Gemini Clone 2.0 is a modern, React.js-based application that replicates the core functionality of Google Gemini using the Gemini API. Built with a sleek and responsive user interface. ",
+      "Built a responsive web application replicating the core functionality of Google Gemini. Secured API calls through environment variables and server-side proxy routing. Added rate limiting and CORS policies to enhance API security",
     ],
     moreOnProject: "../../../MoreAboutProject/GCProject/GCP.html",
     vercelLink: "https://gemini-clone-peach-alpha.vercel.app/",
   },
 
   {
-    projectTitle: "Travel Tracker Project",
+    projectTitle: "Travel Tracker Application",
     category: ["mern", "js", "react", "sql", "css"],
     imgPath: "/Map.png",
     gitHubUrl: "https://github.com/ArciRamona/PostgreSQL-Travel-Tracker.git",
+    text: "Stack: Node.js, EJS, RDBMS (PostgreSQL), Express",
     subTitle: [
-      "This project uses a JavaScript-based full-stack setup with Node.js, Nodemon, and EJS renders dynamic views by embedding JavaScript in HTML. For data handling I use RDBMS.",
+      "Designed and deployed a travel tracking app with secure session management. Sanitized user inputs to prevent injection attacks. Enforced role-based access control for different user tiers.",
     ],
     moreOnProject: "../../../MoreAboutProject/TTPProject/TTP.html",
   },
 
   {
-    projectTitle: "Ecommerce Website Project",
+    projectTitle: "Medical Supplier E-Commerce Website (In Progress)",
     category: ["mern", "js", "react", "sql", "css"],
     imgPath: "/Eco-mmerceMDS1.png",
     gitHubUrl: "https://github.com/ArciRamona/Eco-mmerce-store.git",
+    text: "Stack: React.js, Redux Toolkit, MongoDB, Node.js, Express",
     subTitle: [
-      "This Medical Supplier E-commerce Website is being developed using React.js, Redux Toolkit, and MongoDB. The backend with Node.js and Express is planned for development.",
+      "Focused on integrating AWS WAF and IAM-based backend security. Planned SSL/TLS encryption and secure API gateway integration.",
     ],
     vercelLink: "https://eco-mmerce-store.vercel.app/",
   },
 
   {
-    projectTitle: "My React Porfolio Project Resource Code",
-    category: ["js", "react", "css"],
+    projectTitle: "AI-Powered Intrusion Detection (Portfolio Project)",
+    category: ["js", "react", "css", "Python", "Scikit-learn", "AWS SageMaker"],
     imgPath: "/MyReactPortfolioResourceCode1.png", // TODO
     gitHubUrl: "https://github.com/ArciRamona/Gladys-Doroin-Portfolio.git",
+    text: "Stack: Python, Scikit-learn, AWS SageMaker",
     subTitle: [
-      "Crafting Modern Web Experiences with React, JavaScript, HTML, and CSS through this portfolio project",
+      "Trained a machine learning model to detect abnormal login patterns and traffic spikes. Integrated with AWS Lambda for real-time detection and alerting. Created a Flask-based dashboard to visualize threat analytics.",
     ],
     vercelLink: "https://gladys-doroin-portfolio.vercel.app/",
+  },
+
+  {
+    projectTitle: "Security Analytics Dashboard (Portfolio Project)",
+    category: ["Python", "AWS CloudWatch", "Plotly/Dash"],
+    imgPath: "", // TODO
+    gitHubUrl: "",
+    text: "Stack: Python, Scikit-learn, AWS SageMaker",
+    subTitle: [
+      "Trained a machine learning model to detect abnormal login patterns and traffic spikes. Integrated with AWS Lambda for real-time detection and alerting. Created a Flask-based dashboard to visualize threat analytics.",
+    ],
+    vercelLink: "",
   },
 
   {

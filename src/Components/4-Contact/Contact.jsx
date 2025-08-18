@@ -29,12 +29,12 @@ const Contact = () => {
             Contact
           </motion.h1>
           <p className="sub-title">
-            I’m always excited to connect with others in the industry,
-            collaborate on innovative projects, or simply chat about new ideas
-            in tech, design, and e-commerce. Whether you’re looking to start a
-            project, discuss potential partnerships, or just want to reach out,
-            feel free to get in touch! I look forward to hearing from you and
-            exploring how we can work together to bring your vision to life.
+            I’m always excited to connect with industry professionals,
+            collaborate on secure and innovative projects, or discuss how AI and
+            cloud technology can be used to protect and scale applications.
+            Whether you’re looking to secure a web app, build a cloud-native
+            solution, or integrate AI-driven threat detection, let’s make it
+            happen — safely and efficiently.
           </p>
           <div style={{ justifyContent: "space-between" }} className="flex">
             <form
