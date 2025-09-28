@@ -65,7 +65,7 @@ main section.right-section.flex {
 
 .light .card {
   border: none;
-  /* border: 0.1px solid var(--subtitle); */
+  border: 0.1px solid var(--subtitle);
 }
 
 .light .card:hover {
@@ -90,8 +90,9 @@ main section.right-section.flex {
 }
 
 .card .box .title {
-  color: var(--title);
+  color: var(--subtitle);
   text-transform: capitalize;
+  font-size: 1.2rem;
 }
 
 .card .box .text {
