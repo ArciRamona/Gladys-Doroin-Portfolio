@@ -52,7 +52,7 @@ export const myProjects = [
   {
     projectTitle: "AI-Powered Intrusion Detection",
     category: ["js", "react", "css", "Python", "Scikit-learn", "AWS SageMaker"],
-    imgPath: "/MyReactPortfolioResourceCode1.png", // TODO
+    imgPath: "../../../public/portfolioimage.png", // TODO
     gitHubUrl: "https://github.com/ArciRamona/Gladys-Doroin-Portfolio.git",
     text: "Stack: Python, Scikit-learn, AWS SageMaker",
     subTitle: [
