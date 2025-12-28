@@ -61,7 +61,7 @@ const Certifications = () => {
           }}
           className="title-certifications"
         >
-          📜 Training Certifications
+          Training Certifications
         </motion.h2>
       </div>
       <motion.div

@@ -61,9 +61,14 @@ section.hero-wrapper p.about {
   max-width: 80%;
 }
 
+section.hero-wrapper p.about span {
+  color: var(--peach);
+  font-weight: 600;
+}
+
 .light section.hero-wrapper p.about span {
   font-weight: 600;
-  /* color: var(--peach); */
+  color: var(--title);
 }
 
 section.hero-wrapper .all-icons {

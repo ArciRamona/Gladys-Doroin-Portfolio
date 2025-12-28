@@ -36,7 +36,7 @@ const hero = () => {
               transition={{ duration: 3, type: "spring" }}
               className="title"
             >
-              Aspiring Cloud Security & AI-Powered Software Engineer <br />
+              Aspiring Cybersecurity, Cloud Security & Data Science <br />
               {/* <span className="subTitle">
                 Enthusiast with a Passion for E-Commerce and Creative Design{" "}
               </span> */}
@@ -51,74 +51,34 @@ const hero = () => {
               }}
               className="about"
             >
-              I’m a Computer Science student and MERN Stack Developer with
-              expertise in Data Science, Cloud Deployment, and Web Application
-              Security. My work blends modern web technologies with AI-driven
-              features — and now integrates advanced security practices to
-              protect and scale applications in the cloud. <br /> <br />
-              From building secure, scalable e-commerce platforms to deploying
-              AI-powered analytics dashboards, I aim to deliver solutions that
-              are{" "}
+              {" "}
+              I am a Computer Science student and{" "}
               <span className="AboutHighlights">
-                functional, intelligent, and cyber-resilient
-              </span>
-              . Whether it’s securing web applications, analyzing data for
-              threat detection, or designing seamless user experiences, my focus
-              is on creating with purpose and precision. <br /> <br />
-              Currently advancing in{" "}
-              <span className="AboutHighlights">
-                {" "}
-                AWS Cloud Security, Ethical Hacking, and AI Security{" "}
+                Cybersecurity & Cloud Security Associate
               </span>{" "}
-              to bridge the gap between software development and cybersecurity
-              engineering.
-              {/* Hi! I’m a Computer Science student passionate about building
-              smart, scalable E-Commerce solutions. I specialize in the{" "}
-              <span className="AboutHighlights">MERN stack</span>,{" "}
-              <span className="AboutHighlights">JavaScript</span>, and{" "}
-              <span className="AboutHighlights">Data Science</span>, with a
-              growing focus on
-              <span className="AboutHighlights">AI-powered features</span> for
-              web apps. <br /> <br />
-              With a creative edge in{" "}
-              <span className="AboutHighlights">brand design</span>, I blend
-              functionality with aesthetics to deliver seamless digital
-              experiences. Whether it’s crafting responsive interfaces,
-              analyzing data, or shaping brand identities - I aim to create with
-              purpose and precision. Currently honing my skills in{" "}
-              <span className="AboutHighlights">Web development</span> and{" "}
-              <span className="AboutHighlights">Machine Learning</span>,
-              focusing on integrating{" "}
-              <span className="AboutHighlights">AI-driven Features</span> into
-              e-commerce solutions. Whether it’s designing a responsive website,
-              analyzing data for actionable insights, or crafting a compelling
-              brand identity, I’m committed to excellence and continuous growth. */}
-              {/* Hello! I’m a passionate Computer Science
-              student with a knack for problem-solving and a love for creating
-              impactful digital solutions. My expertise spans{" "}
-              <span className="AboutHighlights">JavaScript</span> ,{" "}
-              <span className="AboutHighlights">MERN stack development</span>,
-              and <span className="AboutHighlights">Data Science</span>, with a
-              specialization in{" "}
-              <span className="AboutHighlights">E-commerce platforms</span>. I
-              thrive on blending technology and innovation to build
-              user-friendly applications that deliver seamless online
-              experiences. <br /> <br /> Beyond development, I bring a creative
-              edge as a <span className="AboutHighlights">Brand Creator</span>,
-              leveraging my background in graphic design to craft visually
-              engaging and cohesive brand identities. My unique combination of
-              technical and artistic skills allows me to approach projects
-              holistically, ensuring both functionality and aesthetics are at
-              the forefront. <br />
-              <br />
-              I’m currently honing my skills in{" "}
-              <span className="AboutHighlights">Web development</span> and{" "}
-              <span className="AboutHighlights">Machine Learning</span>,
-              focusing on integrating{" "}
-              <span className="AboutHighlights">AI-driven Features</span> into
-              e-commerce solutions. Whether it’s designing a responsive website,
-              analyzing data for actionable insights, or crafting a compelling
-              brand identity, I’m committed to excellence and continuous growth. */}
+              with a strong foundation in secure web development, cloud
+              deployment, and data-driven security analysis. My background
+              includes hands-on experience with modern web technologies{" "}
+              <span className="AboutHighlights">(MERN stack)</span>,
+              Python-based data analysis, and AWS cloud environments, with a
+              growing specialization in securing applications and infrastructure
+              at scale. <br /> <br />
+              My work focuses on building and protecting secure, scalable
+              applications — from web platforms deployed in the cloud to
+              data-driven dashboards used for monitoring and analysis. I apply
+              cybersecurity principles such as access control, secure
+              authentication, vulnerability awareness, and logging, alongside
+              data analysis techniques to support threat detection and system
+              reliability. <br /> <br />
+              Currently, I am advancing my skills in{" "}
+              <span className="AboutHighlights">
+                AWS Cloud Security, Ethical Hacking, and AI-driven security
+                concepts
+              </span>
+              , with the goal of bridging software development and cybersecurity
+              engineering. I am passionate about creating solutions that are not
+              only functional and intelligent, but also resilient, compliant,
+              and secure by design.{" "}
             </motion.p>
           </div>
           <motion.div

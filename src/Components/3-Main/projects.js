@@ -1,50 +1,48 @@
 export const myProjects = [
   {
-    projectTitle: "E-Commerce Security Platform",
+    projectTitle: "Secure E-Commerce Platform",
     category: ["mern", "js", "react", "css", "redux"],
     imgPath: "/EcommerceProjectImage1.png",
     vercelLink: "https://souq-box-to9j.vercel.app/",
     gitHubUrl: "https://github.com/ArciRamona/Souq-Box.git",
-    text: "Stack: React.js, Redux Toolkit, Node.js, Express, MongoDB, Stripe API",
+    text: "Stack: React.js, Redux Toolkit, Node.js, Express, MongoDB, Stripe API, AWS",
     subTitle: [
-      `Developed a full-stack e-commerce solution with secure authentication (JWT + refresh tokens) and password hashing (bcrypt).
-    Implemented input validation to prevent SQL injection and XSS attacks.
-    Configured HTTPS and secure payment handling via Stripe API.
-    Deployed with AWS S3 encryption and security group restrictions.`,
+      `Developed a full-stack e-commerce application with secure authentication using JWT, refresh tokens, and bcrypt password hashing.
+       Implemented input validation and sanitization to mitigate SQL injection and XSS attacks.
+       Configured HTTPS, secure payment workflows via Stripe API, and enforced backend security best practices.
+       Deployed assets with AWS S3 encryption, restricted access using security groups, and applied cloud security controls.`,
     ],
   },
 
   {
-    projectTitle: "Gemini Clone 2.0",
+    projectTitle: "Gemini Clone 2.0 (Secure AI Web Application)",
     category: ["mern", "js", "react", "css", "node"],
     imgPath: "/gemini.png",
     gitHubUrl: "https://github.com/ArciRamona/Gemini-Clone.git",
     text: "Stack: React.js, Gemini API",
     subTitle: [
-      "Built a responsive web application replicating the core functionality of Google Gemini. Secured API calls through environment variables and server-side proxy routing. Added rate limiting and CORS policies to enhance API security",
+      "Built a responsive AI-powered web application replicating core Gemini functionality.Secured API usage through environment variables, server-side proxy routing, and access control. Implemented rate limiting and CORS policies to protect against abuse and unauthorized access.",
     ],
     moreOnProject: "../../../MoreAboutProject/GCProject/GCP.html",
     vercelLink: "https://gemini-clone-peach-alpha.vercel.app/",
   },
 
   {
-    projectTitle: "Travel Tracker Application",
+    projectTitle: "Secure Travel Tracker Application",
     category: ["mern", "js", "react", "sql", "css"],
     imgPath: "/Map.png",
     gitHubUrl: "https://github.com/ArciRamona/PostgreSQL-Travel-Tracker.git",
-    text: "Stack: Node.js, EJS, RDBMS (PostgreSQL), Express",
-    subTitle: [
-      "Designed and deployed a travel tracking app with secure session management. Sanitized user inputs to prevent injection attacks. Enforced role-based access control for different user tiers.",
-    ],
-    moreOnProject: "../../../MoreAboutProject/TTPProject/TTP.html",
+    text: "Stack: Node.js, EJS, Express, PostgresSQL",
+    subTitle:
+      "Designed and deployed a travel tracking system with secure session management. Sanitized user inputs to prevent injection vulnerabilities. Implemented role-based access control (RBAC) to manage different user permission levels.",
   },
 
   {
-    projectTitle: "Medical Supplier E-Commerce Website (In Progress)",
+    projectTitle: "Medical Supplier E-Commerce Platform (In Progress)",
     category: ["mern", "js", "react", "sql", "css"],
     imgPath: "/Eco-mmerceMDS1.png",
     gitHubUrl: "https://github.com/ArciRamona/Eco-mmerce-store.git",
-    text: "Stack: React.js, Redux Toolkit, MongoDB, Node.js, Express",
+    text: "Stack: React.js, Redux Toolkit, MongoDB, Node.js, Express, AWS",
     subTitle: [
       "Focused on integrating AWS WAF and IAM-based backend security. Planned SSL/TLS encryption and secure API gateway integration.",
     ],
@@ -52,7 +50,7 @@ export const myProjects = [
   },
 
   {
-    projectTitle: "AI-Powered Intrusion Detection (Portfolio Project)",
+    projectTitle: "AI-Powered Intrusion Detection",
     category: ["js", "react", "css", "Python", "Scikit-learn", "AWS SageMaker"],
     imgPath: "/MyReactPortfolioResourceCode1.png", // TODO
     gitHubUrl: "https://github.com/ArciRamona/Gladys-Doroin-Portfolio.git",
@@ -64,7 +62,7 @@ export const myProjects = [
   },
 
   {
-    projectTitle: "Security Analytics Dashboard (Portfolio Project)",
+    projectTitle: "Security Analytics Dashboard",
     category: ["Python", "AWS CloudWatch", "Plotly/Dash"],
     imgPath: "", // TODO
     gitHubUrl: "",
@@ -75,25 +73,25 @@ export const myProjects = [
     vercelLink: "",
   },
 
-  {
-    projectTitle: "Adobe Photoshop Design Project",
-    category: ["ps"],
-    imgPath: "/PhotoManipulationOrange&Fish-31.png",
-    subTitle:
-      "Unleashing Visual Fantasies: A Photoshop Photo Manipulation Journey",
-    vercelLink:
-      "https://www.facebook.com/media/set/?set=a.122094037844630732&type=3",
-  },
+  // {
+  //   projectTitle: "Adobe Photoshop Design Project",
+  //   category: ["ps"],
+  //   imgPath: "/PhotoManipulationOrange&Fish-31.png",
+  //   subTitle:
+  //     "Unleashing Visual Fantasies: A Photoshop Photo Manipulation Journey",
+  //   vercelLink:
+  //     "https://www.facebook.com/media/set/?set=a.122094037844630732&type=3",
+  // },
 
-  {
-    projectTitle: "Adobe Illustration Design Project",
-    category: ["Ai"],
-    imgPath: "/Poster-Design-1.png",
-    subTitle:
-      "Illustrated Impact: Eye-Catching Posters with Artistic Poster Creations in Illustration",
-    vercelLink:
-      "https://www.facebook.com/media/set/?set=a.122097747002630732&type=3",
-  },
+  // {
+  //   projectTitle: "Adobe Illustration Design Project",
+  //   category: ["Ai"],
+  //   imgPath: "/Poster-Design-1.png",
+  //   subTitle:
+  //     "Illustrated Impact: Eye-Catching Posters with Artistic Poster Creations in Illustration",
+  //   vercelLink:
+  //     "https://www.facebook.com/media/set/?set=a.122097747002630732&type=3",
+  // },
 
   // {
   //   projectTitle: "Adobe Illustration",
