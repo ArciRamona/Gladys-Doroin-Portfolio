@@ -60,9 +60,13 @@ const hero = () => {
               deployment, and data-driven security analysis. My background
               includes hands-on experience with modern web technologies{" "}
               <span className="AboutHighlights">(MERN stack)</span>,
-              Python-based data analysis, and AWS cloud environments, with a
-              growing specialization in securing applications and infrastructure
-              at scale. <br /> <br />
+              <span className="AboutHighlights">
+                Python-based data analysis
+              </span>
+              , and{" "}
+              <span className="AboutHighlights">AWS cloud environments</span>,
+              with a growing specialization in securing applications and
+              infrastructure at scale. <br /> <br />
               My work focuses on building and protecting secure, scalable
               applications — from web platforms deployed in the cloud to
               data-driven dashboards used for monitoring and analysis. I apply
@@ -71,9 +75,10 @@ const hero = () => {
               data analysis techniques to support threat detection and system
               reliability. <br /> <br />
               Currently, I am advancing my skills in{" "}
+              <span className="AboutHighlights">AWS Cloud Security </span>,{" "}
+              <span className="AboutHighlights">Ethical Hacking </span>, and{" "}
               <span className="AboutHighlights">
-                AWS Cloud Security, Ethical Hacking, and AI-driven security
-                concepts
+                AI-driven security concepts
               </span>
               , with the goal of bridging software development and cybersecurity
               engineering. I am passionate about creating solutions that are not
