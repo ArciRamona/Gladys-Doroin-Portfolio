@@ -2,7 +2,7 @@ import { useState } from "react";
 import "./Main.css";
 import { myProjects } from "./projects";
 import { motion } from "framer-motion";
-import { section } from "framer-motion/client";
+// import { section } from "framer-motion/client";
 
 function Main() {
   const [currentActive, setcurrentActive] = useState("all");

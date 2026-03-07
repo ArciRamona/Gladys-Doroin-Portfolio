@@ -14,6 +14,14 @@ main.flex {
   color: var(--title);
 }
 
+.title-certifications {
+  font-family: "Outfit", sans-serif;
+  font-size: 2.1rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: var(--title);
+}
+
 main section.left-section.flex {
   flex-direction: column;
   gap: 10px;
@@ -62,13 +70,19 @@ main section.right-section.flex {
 }
 
 .card {
-  box-shadow: 0 1px 5px #00000032;
-  border: 0.7px solid rgba(03, 188, 252, 0.3);
+  /* box-shadow: 0 1px 5px #00000032; */
+  /* border: 0.7px solid rgba(03, 188, 252, 0.3);
   border-radius: 5px;
   background-image: linear-gradient(
     rgba(255, 255, 255, 0.176),
     rgba(255, 255, 255, 0.05)
-  );
+  ); */
+  /* width: 250px; */
+  box-shadow: 2px 2px 20px var(--border);
+  padding: 15px;
+  border-radius: 10px;
+
+  text-align: center;
 }
 
 .light .card {
