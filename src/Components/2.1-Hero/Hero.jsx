@@ -22,7 +22,7 @@ const hero = () => {
             className="parent-avatar flex"
           >
             <img
-              src="/Enhance-ID_7141.jpg"
+              src="/182B4F41-9734-40CA-AB84-2AA49E03F9BA (1).jpg"
               className="avatar"
               width={250}
               alt=""
@@ -36,7 +36,9 @@ const hero = () => {
               transition={{ duration: 3, type: "spring" }}
               className="title"
             >
-              Aspiring Cybersecurity, Cloud Security & Data Science <br />
+              {" "}
+              Cybersecurity & Cloud Security | Data Science | Computer Science
+              Student <br />
               {/* <span className="subTitle">
                 Enthusiast with a Passion for E-Commerce and Creative Design{" "}
               </span> */}
@@ -52,7 +54,41 @@ const hero = () => {
               className="about"
             >
               {" "}
-              I am a Computer Science student and{" "}
+              I am a Computer Science student and aspiring{" "}
+              <span className="AboutHighlights">
+                Cybersecurity & Cloud Security professional{" "}
+              </span>{" "}
+              with a strong foundation in secure web development, cloud
+              deployment, and data-driven analysis. My technical background
+              includes hands-on experience with modern web technologies
+              <span className="AboutHighlights">
+                {" "}
+                (MERN stack), Python-based data analytics, and AWS cloud
+                environments.
+              </span>{" "}
+              <br /> <br /> My work focuses on building and securing scalable
+              applications by applying cybersecurity principles such as secure
+              authentication, access control, data protection, and vulnerability
+              awareness . I am passionate about developing systems that are not
+              only functional, but also resilient and secure by design.
+              <br /> <br /> In addition to my technical background, I have
+              completed training in{" "}
+              <span className="AboutHighlights">Bookkeeping</span> and{" "}
+              <span className="AboutHighlights">financial data management</span>
+              . I have developed knowledge in financial workflows, transaction
+              tracking, and data organization, along with familiarity in using
+              cloud-based accounting platforms such as{" "}
+              <span className="AboutHighlights">QuickBooks Online</span>. This
+              allows me to understand how technology, security, and financial
+              systems work together in modern business environments. <br />{" "}
+              <br /> I am currently advancing my skills in{" "}
+              <span className="AboutHighlights">
+                AWS Cloud Security, Ethical Hacking, and AI-driven security
+                concepts
+              </span>
+              , with the goal of bridging software development, cybersecurity,
+              and financial systems (FinTech).
+              {/* I am a Computer Science student and{" "}
               <span className="AboutHighlights">
                 Cybersecurity & Cloud Security Associate
               </span>{" "}
@@ -83,7 +119,7 @@ const hero = () => {
               , with the goal of bridging software development and cybersecurity
               engineering. I am passionate about creating solutions that are not
               only functional and intelligent, but also resilient, compliant,
-              and secure by design.{" "}
+              and secure by design.{" "} */}
             </motion.p>
           </div>
           <motion.div

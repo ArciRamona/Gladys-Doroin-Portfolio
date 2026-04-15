@@ -37,7 +37,7 @@ const certifications = [
 
 const Certifications = () => {
   const [theme, setTheme] = useState(
-    localStorage.getItem("currentMode") ?? "dark"
+    localStorage.getItem("currentMode") ?? "dark",
   );
 
   useEffect(() => {

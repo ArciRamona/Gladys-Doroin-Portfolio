@@ -2,11 +2,12 @@
 import { useEffect, useState } from "react";
 
 import Header from "./Components/1-Header/Header";
-import Hero from "./Components/2-Hero/Hero";
+import Hero from "./Components/2.1-Hero/Hero";
 import Contact from "./Components/4-Contact/Contact";
 import Footer from "./Components/5-Footer/Footer";
 import Main from "./Components/3-Main/Main";
-import Certifications from "./Components/Certifications/Certfications";
+import Certifications from "./Components/6-Certifications/Certfications";
+import BookkeepingHero from "./Components/2-Bookkeeping/Bookkeeping";
 
 function App() {
   useEffect(() => {
@@ -25,6 +26,8 @@ function App() {
       <div id="up" className="container">
         <Header />
         <Hero />
+        <div className="divider" />
+        <BookkeepingHero />
         <div className="divider" />
         <Main />
         <div className="divider" />

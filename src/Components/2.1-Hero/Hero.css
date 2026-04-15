@@ -62,13 +62,13 @@ section.hero-wrapper p.about {
 }
 
 section.hero-wrapper p.about span {
-  color: var(--peach);
-  font-weight: 600;
+  /* color: var(--peach); */
+  font-weight: 700;
 }
 
 .light section.hero-wrapper p.about span {
-  font-weight: 600;
-  color: var(--title);
+  font-weight: 700;
+  /* color: var(--title); */
 }
 
 section.hero-wrapper .all-icons {

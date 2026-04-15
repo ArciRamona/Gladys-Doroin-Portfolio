@@ -29,12 +29,11 @@ const Contact = () => {
             Contact
           </motion.h1>
           <p className="sub-title">
-            I’m always excited to connect with industry professionals,
-            collaborate on secure and innovative projects, or discuss how AI and
-            cloud technology can be used to protect and scale applications.
-            Whether you’re looking to secure a web app, build a cloud-native
-            solution, or integrate AI-driven threat detection, let’s make it
-            happen — safely and efficiently.
+            I’m always open to connecting with professionals, collaborating on
+            projects, or exploring opportunities in cybersecurity, cloud
+            computing, and financial systems. Whether it’s building secure
+            applications, protecting data, or supporting cloud-based business
+            solutions, I’m eager to learn, contribute, and grow.
           </p>
           <div style={{ justifyContent: "space-between" }} className="flex">
             <form

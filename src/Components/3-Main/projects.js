@@ -10,7 +10,7 @@ export const myProjects = [
       `Developed a full-stack e-commerce application with secure authentication using JWT, refresh tokens, and bcrypt password hashing.
        Implemented input validation and sanitization to mitigate SQL injection and XSS attacks.
        Configured HTTPS, secure payment workflows via Stripe API, and enforced backend security best practices.
-       Deployed assets with AWS S3 encryption, restricted access using security groups, and applied cloud security controls.`,
+       (In progress - Deployed assets with AWS S3 encryption, restricted access using security groups, and applied cloud security controls).`,
     ],
   },
 
@@ -38,25 +38,25 @@ export const myProjects = [
   },
 
   {
-    projectTitle: "Medical Supplier E-Commerce Platform (In Progress)",
+    projectTitle: "Medical Supplier E-Commerce Platform",
     category: ["mern", "js", "react", "sql", "css"],
     imgPath: "/Eco-mmerceMDS1.png",
     gitHubUrl: "https://github.com/ArciRamona/Eco-mmerce-store.git",
-    text: "Stack: React.js, Redux Toolkit, MongoDB, Node.js, Express, AWS",
+    text: "Teck Stack: React.js, Redux Toolkit, MongoDB, Node.js, Express, AWS",
     subTitle: [
-      "Focused on integrating AWS WAF and IAM-based backend security. Planned SSL/TLS encryption and secure API gateway integration.",
+      "Focused on integrating AWS WAF and IAM-based backend security. Planned SSL/TLS encryption and secure API gateway integration(In Progress – Security Architecture & AWS Integration Phase).",
     ],
     vercelLink: "https://eco-mmerce-store.vercel.app/",
   },
 
   {
-    projectTitle: "AI-Powered Intrusion Detection",
+    projectTitle: "Personal Developer Portfolio (React)",
     category: ["js", "react", "css", "Python", "Scikit-learn", "AWS SageMaker"],
     imgPath: "../../../public/portfolioimage.png", // TODO
     gitHubUrl: "https://github.com/ArciRamona/Gladys-Doroin-Portfolio.git",
-    text: "Stack: Python, Scikit-learn, AWS SageMaker",
+    text: "Tech Stack:    React.js • CSS • Framer Motion • Lottie Animations • Vite  Features: Responsive UI/UX designAnimated sections using Framer Motion Project showcase with GitHub integration Skills and certifications display Bookkeeping & cybersecurity integration",
     subTitle: [
-      "Trained a machine learning model to detect abnormal login patterns and traffic spikes. Integrated with AWS Lambda for real-time detection and alerting. Created a Flask-based dashboard to visualize threat analytics.",
+      "A fully responsive personal portfolio built using React.js to showcase my projects, skills, and experience in Cybersecurity, Cloud Security, Data Science, and Bookkeeping. Designed with modern UI principles, smooth animations, and component-based architecture.",
     ],
     vercelLink: "https://gladys-doroin-portfolio.vercel.app/",
   },
