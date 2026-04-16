@@ -29,8 +29,8 @@ function App() {
         <div className="divider" />
         <Main />
         <div className="divider" />
-        <BookkeepingHero />
-        <div className="divider" />
+        {/* <BookkeepingHero />
+        <div className="divider" /> */}
         <Certifications />
         <div className="divider" />
         <Contact />
