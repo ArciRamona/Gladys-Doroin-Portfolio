@@ -29,11 +29,11 @@ const Contact = () => {
             Contact
           </motion.h1>
           <p className="sub-title">
-            I’m always open to connecting with professionals, collaborating on
-            projects, or exploring opportunities in cybersecurity, cloud
-            computing, and financial systems. Whether it’s building secure
-            applications, protecting data, or supporting cloud-based business
-            solutions, I’m eager to learn, contribute, and grow.
+            I welcome connections with cloud and cybersecurity professionals,
+            recruiters, and technology teams. I am interested in learning,
+            collaborating on practical security projects, and exploring
+            opportunities where I can contribute my software development
+            foundation while growing in cloud security engineering.
           </p>
           <div style={{ justifyContent: "space-between" }} className="flex">
             <form
@@ -60,7 +60,7 @@ const Contact = () => {
                   Email
                 </label>
                 <input
-                  type="text"
+                  type="email"
                   name="email"
                   id="email"
                   placeholder="Email"

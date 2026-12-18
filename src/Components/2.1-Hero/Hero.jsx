@@ -37,11 +37,10 @@ const hero = () => {
               className="title"
             >
               {" "}
-              Cybersecurity & Cloud Security | Data Science | Computer Science
-              Student <br />
-              {/* <span className="subTitle">
-                Enthusiast with a Passion for E-Commerce and Creative Design{" "}
-              </span> */}
+              Aspiring Cloud Security Engineer <br />
+              <span className="subTitle">
+                AWS Cloud Security | Cybersecurity | Secure Software Engineering{" "}
+              </span>
             </motion.h1>
             <motion.p
               id="About"
@@ -53,73 +52,46 @@ const hero = () => {
               }}
               className="about"
             >
-              {" "}
-              I am a Computer Science student and aspiring{" "}
+              I am a Computer Science student building toward a career in{" "}
+              <span className="AboutHighlights">Cloud Security Engineering</span>.
+              My foundation includes secure full-stack development with the{" "}
+              <span className="AboutHighlights">MERN stack</span>, Python,
+              networking, Linux, and AWS fundamentals.
+
+              <br /> <br />
+
+              I am developing practical cloud security skills through focused
+              projects in{" "}
               <span className="AboutHighlights">
-                Cybersecurity & Cloud Security professional{" "}
-              </span>{" "}
-              with a strong foundation in secure web development, cloud
-              deployment, and data-driven analysis. My technical background
-              includes hands-on experience with modern web technologies
-              <span className="AboutHighlights">
-                {" "}
-                (MERN stack), Python-based data analytics, and AWS cloud
-                environments.
-              </span>{" "}
-              <br /> <br /> My work focuses on building and securing scalable
-              applications by applying cybersecurity principles such as secure
-              authentication, access control, data protection, and vulnerability
-              awareness . I am passionate about developing systems that are not
-              only functional, but also resilient and secure by design.
-              <br /> <br /> In addition to my technical background, I have
-              completed training in{" "}
-              <span className="AboutHighlights">Bookkeeping</span> and{" "}
-              <span className="AboutHighlights">financial data management</span>
-              . I have developed knowledge in financial workflows, transaction
-              tracking, and data organization, along with familiarity in using
-              cloud-based accounting platforms such as{" "}
-              <span className="AboutHighlights">QuickBooks Online</span>. This
-              allows me to understand how technology, security, and financial
-              systems work together in modern business environments. <br />{" "}
-              <br /> I am currently advancing my skills in{" "}
-              <span className="AboutHighlights">
-                AWS Cloud Security, Ethical Hacking, and AI-driven security
-                concepts
+                AWS identity and access management, security monitoring, and
+                cloud configuration assessment
               </span>
-              , with the goal of bridging software development, cybersecurity,
-              and financial systems (FinTech).
-              {/* I am a Computer Science student and{" "}
+              . My goal is to understand how cloud environments are designed,
+              monitored, tested, and protected.
+
+              <br /> <br />
+
+              My software development experience includes authentication,
+              password hashing, input validation, API integration, and database
+              management. I am applying this foundation to build systems with
+              security considered throughout the development lifecycle.
+
+              <br /> <br />
+
+              Alongside my technical studies, I have completed training in{" "}
               <span className="AboutHighlights">
-                Cybersecurity & Cloud Security Associate
-              </span>{" "}
-              with a strong foundation in secure web development, cloud
-              deployment, and data-driven security analysis. My background
-              includes hands-on experience with modern web technologies{" "}
-              <span className="AboutHighlights">(MERN stack)</span>,
-              <span className="AboutHighlights">
-                Python-based data analysis
+                bookkeeping and financial data management
               </span>
-              , and{" "}
-              <span className="AboutHighlights">AWS cloud environments</span>,
-              with a growing specialization in securing applications and
-              infrastructure at scale. <br /> <br />
-              My work focuses on building and protecting secure, scalable
-              applications — from web platforms deployed in the cloud to
-              data-driven dashboards used for monitoring and analysis. I apply
-              cybersecurity principles such as access control, secure
-              authentication, vulnerability awareness, and logging, alongside
-              data analysis techniques to support threat detection and system
-              reliability. <br /> <br />
-              Currently, I am advancing my skills in{" "}
-              <span className="AboutHighlights">AWS Cloud Security </span>,{" "}
-              <span className="AboutHighlights">Ethical Hacking </span>, and{" "}
-              <span className="AboutHighlights">
-                AI-driven security concepts
-              </span>
-              , with the goal of bridging software development and cybersecurity
-              engineering. I am passionate about creating solutions that are not
-              only functional and intelligent, but also resilient, compliant,
-              and secure by design.{" "} */}
+              , including familiarity with QuickBooks Online. This gives me
+              additional context for the importance of data integrity, access
+              control, and protecting business information.
+
+              <br /> <br />
+
+              I am continuously strengthening my knowledge through hands-on
+              practice and professional learning, with the long-term goal of
+              contributing to secure, reliable, and resilient cloud
+              infrastructure.
             </motion.p>
           </div>
           <motion.div

@@ -61,7 +61,7 @@ const Certifications = () => {
           }}
           className="title-certifications"
         >
-          Training Certifications
+          Training & Professional Development
         </motion.h2>
       </div>
       <motion.div
@@ -87,6 +87,19 @@ const Certifications = () => {
           </div>
         ))}
       </motion.div>
+
+      <div className="learning-panel">
+        <h3>Currently studying</h3>
+        <div className="learning-items">
+          <span><strong>In progress</strong> · Google Cybersecurity Professional Certificate</span>
+          <span><strong>In progress</strong> · CompTIA Network+ (N10-009)</span>
+          <span><strong>Next learning goal</strong> · CompTIA Security+ (SY0-701)</span>
+          <span><strong>Future learning goal</strong> · AWS Solutions Architect – Associate</span>
+        </div>
+        <p className="learning-note">
+          Learning goals are shown separately from completed credentials.
+        </p>
+      </div>
     </section>
   );
 };

@@ -59,3 +59,45 @@
 .cert-card a:hover {
   background: var(--blue);
 }
+
+.learning-panel {
+  margin-top: 2rem;
+  padding: 1.4rem 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: rgba(93, 188, 252, .045);
+}
+
+.learning-panel h3 {
+  color: var(--title);
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.learning-items {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .8rem 1.5rem;
+}
+
+.learning-items span {
+  color: var(--subtitle);
+  font-size: .88rem;
+  line-height: 1.5;
+}
+
+.learning-items strong {
+  color: var(--blue);
+}
+
+.learning-note {
+  margin-top: 1rem;
+  color: var(--subtitle);
+  font-size: .78rem;
+}
+
+@media (max-width: 600px) {
+  .learning-items {
+    grid-template-columns: 1fr;
+  }
+}

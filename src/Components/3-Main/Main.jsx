@@ -1,241 +1,107 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
+import { motion } from "framer-motion";
 import "./Main.css";
 import { myProjects } from "./projects";
-import { motion } from "framer-motion";
-// import { section } from "framer-motion/client";
+
+const filters = [
+  { label: "All projects", value: "all" },
+  { label: "Cloud security", value: "cloud" },
+  { label: "Application security", value: "application" },
+  { label: "Full-stack", value: "fullstack" }
+];
 
 function Main() {
-  const [currentActive, setcurrentActive] = useState("all");
-  const [arr, setArr] = useState(myProjects);
+  const [activeFilter, setActiveFilter] = useState("all");
 
-  const handleClick = (buttonCategory) => {
-    setcurrentActive(buttonCategory);
-
-    const newArr = myProjects.filter((item) => {
-      const ZZZ = item.category.find((myItem) => {
-        return myItem === buttonCategory;
-      });
-
-      return ZZZ === buttonCategory;
-    });
-
-    setArr(newArr);
-  };
+  const visibleProjects = useMemo(() => {
+    if (activeFilter === "all") return myProjects;
+    return myProjects.filter((project) =>
+      project.category.includes(activeFilter)
+    );
+  }, [activeFilter]);
 
   return (
-    <section id="projects-title">
-      <div>
-        <motion.h2
-          initial={{ y: "7rem", opacity: 0 }}
-          animate={{ y: 0, opacity: 1 }}
-          transition={{
-            duration: 4,
-            type: "spring",
-          }}
-          className="title-certifications"
-        >
-          Cybersecurity & Cloud Security Projects
-        </motion.h2>
+    <section id="projects-title" className="projects-section">
+      <div className="section-heading">
+        <p className="section-kicker">SELECTED WORK</p>
+        <h2 className="title-certifications">Featured Projects</h2>
+        <p className="section-intro">
+          Four focused projects showing my journey from secure application
+          development to hands-on AWS cloud security engineering.
+        </p>
       </div>
-      <main id="Projects" className="flex">
-        <section className="flex left-section">
+
+      <div id="Projects" className="project-filters" aria-label="Filter projects">
+        {filters.map((filter) => (
           <button
-            onClick={() => {
-              setcurrentActive("all");
-
-              setArr(myProjects);
-            }}
-            className={currentActive === "all" ? "active" : null}
+            key={filter.value}
+            type="button"
+            onClick={() => setActiveFilter(filter.value)}
+            className={activeFilter === filter.value ? "active" : ""}
+            aria-pressed={activeFilter === filter.value}
           >
-            All projects
+            {filter.label}
           </button>
+        ))}
+      </div>
 
-          <button
-            onClick={() => {
-              handleClick("css");
-            }}
-            className={currentActive === "css" ? "active" : null}
+      <div className="project-grid">
+        {visibleProjects.map((project, index) => (
+          <motion.article
+            key={project.id}
+            className="project-card"
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.45, delay: index * 0.06 }}
           >
-            HTML & CSS
-          </button>
-
-          <button
-            onClick={() => {
-              handleClick("python");
-            }}
-            className={currentActive === "python" ? "active" : null}
-          >
-            Python
-          </button>
-
-          <button
-            onClick={() => {
-              handleClick("scikit-learn");
-            }}
-            className={currentActive === "scikit-learn" ? "active" : null}
-          >
-            Scikit-learn
-          </button>
-
-          <button
-            onClick={() => {
-              handleClick("aws-cloudWatch");
-            }}
-            className={currentActive === "aws-cloudWatch" ? "active" : null}
-          >
-            AWS CloudWatch
-          </button>
-
-          <button
-            onClick={() => {
-              handleClick("aws-SageMaker");
-            }}
-            className={currentActive === "aws-SageMaker" ? "active" : null}
-          >
-            AWS SageMaker
-          </button>
-
-          <button
-            onClick={() => {
-              handleClick("plotly/Dash");
-            }}
-            className={currentActive === "plotly/Dash" ? "active" : null}
-          >
-            Plotly/Dash
-          </button>
-
-          <button
-            onClick={() => {
-              handleClick("js");
-            }}
-            className={currentActive === "js" ? "active" : null}
-          >
-            JavaScript
-          </button>
-
-          <button
-            onClick={() => {
-              handleClick("react");
-            }}
-            className={currentActive === "react" ? "active" : null}
-          >
-            React
-          </button>
-          <button
-            onClick={() => {
-              handleClick("mern");
-            }}
-            className={currentActive === "mern" ? "active" : null}
-          >
-            MERN
-          </button>
-          <button
-            onClick={() => {
-              handleClick("redux");
-            }}
-            className={currentActive === "node" ? "active" : null}
-          >
-            Redux Toolkit
-          </button>
-
-          <button
-            onClick={() => {
-              handleClick("node");
-            }}
-            className={currentActive === "node" ? "active" : null}
-          >
-            Node & Express
-          </button>
-
-          <button
-            onClick={() => {
-              handleClick("sql");
-            }}
-            className={currentActive === "sql" ? "active" : null}
-          >
-            PostgreSQL
-          </button>
-
-          <button
-            onClick={() => {
-              handleClick("");
-            }}
-            className={currentActive === "" ? "active" : null}
-          >
-            SQL
-          </button>
-
-          {/* <button
-            onClick={() => {
-              handleClick("ps");
-            }}
-            className={currentActive === "ps" ? "active" : null}
-          >
-            Adobe Photoshop Design
-          </button>
-
-          <button
-            onClick={() => {
-              handleClick("Ai");
-            }}
-            className={currentActive === "Ai" ? "active" : null}
-          >
-            Adobe Illustration
-          </button> */}
-        </section>
-
-        <section className="flex right-section ">
-          {arr.map((item) => {
-            return (
-              <motion.article
-                layout
-                initial={{ transform: "scale(0)" }}
-                animate={{ transform: "scale(1)" }}
-                transition={{
-                  duration: 2,
-                  type: "spring",
-                }}
-                key={item.imgPath}
-                className="card"
-              >
-                <img src={item.imgPath} alt="" width={269} />
-                <div style={{ width: "256px" }} className="box">
-                  <h1 className="title">{item.projectTitle}</h1>
-                  <h3 className="text">{item.text}</h3>
-                  <p className="sub-title">{item.subTitle}</p>
-                  <div className="flex icons">
-                    <div style={{ gap: "11px" }} className="flex">
-                      <div>
-                        <a className="icon-link1" href={item.vercelLink}></a>
-                      </div>
-                      <div>
-                        <a
-                          className="icon-github-square"
-                          href={item.gitHubUrl}
-                        ></a>
-                      </div>
-                    </div>
-
-                    {/* <div>
-                      <a
-                        style={{ gap: "3px" }}
-                        className="flex link"
-                        href={item.moreOnProject}
-                      >
-                        more
-                        <span
-                          style={{ alignSelf: "end" }}
-                          className="flex icon-arrow-right"
-                        ></span>
-                      </a>
-                    </div> */}
-                  </div>
+            <div className={`project-visual ${project.image ? "has-image" : ""}`}>
+              {project.image ? (
+                <img src={project.image} alt={`${project.projectTitle} preview`} />
+              ) : (
+                <div className="project-visual-placeholder">
+                  <span className="project-number">{project.icon}</span>
+                  <span className="visual-label">CLOUD SECURITY LAB</span>
+                  <span className="visual-lines" aria-hidden="true">
+                    <i /><i /><i />
+                  </span>
                 </div>
-              </motion.article>
-            );
-          })}
-        </section>
-      </main>
+              )}
+              <span className={`project-status ${project.status === "Existing project" ? "status-existing" : ""}`}>
+                {project.status}
+              </span>
+            </div>
+
+            <div className="project-content">
+              <p className="project-eyebrow">{project.eyebrow}</p>
+              <h3>{project.projectTitle}</h3>
+              <p className="project-stack">{project.text}</p>
+              <p className="project-description">{project.description}</p>
+
+              <ul className="project-highlights">
+                {project.highlights.map((highlight) => (
+                  <li key={highlight}>{highlight}</li>
+                ))}
+              </ul>
+
+              <div className="project-links">
+                {project.live && (
+                  <a href={project.live} target="_blank" rel="noreferrer">
+                    Live project <span aria-hidden="true">↗</span>
+                  </a>
+                )}
+                {project.github ? (
+                  <a href={project.github} target="_blank" rel="noreferrer">
+                    GitHub <span aria-hidden="true">↗</span>
+                  </a>
+                ) : (
+                  <span className="project-link-pending">Repository coming soon</span>
+                )}
+              </div>
+            </div>
+          </motion.article>
+        ))}
+      </div>
     </section>
   );
 }
