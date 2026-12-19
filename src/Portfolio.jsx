@@ -33,7 +33,7 @@ export default function Portfolio() {
       <a className="brand" href="#top"><span className="brand-mark">⌑</span><span><b>GLADYS ANDO DOROIN</b><small>CLOUD SECURITY ENGINEERING PORTFOLIO</small></span></a>
       <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">☰</button>
       <nav className={menuOpen ? 'nav-links open' : 'nav-links'}>{[['Home','#top'],['About','#about'],['Skills','#skills'],['Projects','#projects'],['Learning','#learning'],['Contact','#contact']].map(([label,href]) => <a key={label} href={href} onClick={() => setMenuOpen(false)}>{label}</a>)}</nav>
-      <a className="cv-button" href="/Gladys-Doroin-Resume.pdf" target="_blank" rel="noreferrer">↓ <span>Download CV</span></a>
+      <a className="cv-button" href="/Gladys_Doroin_Cybersecurity_Resume.pdf" target="_blank" rel="noreferrer">↓ <span>Download CV</span></a>
     </header>
 
     <main>
