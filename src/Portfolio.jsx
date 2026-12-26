@@ -234,7 +234,7 @@ export default function Portfolio() {
 
           <div className="hero-visual">
             <img
-              src="/Neon-CyberSecurity3.jpeg"
+              src="/Neon-CyberSecurity.png"
               alt="Gladys at a neon-lit cybersecurity workstation with four monitors"
             />
 
